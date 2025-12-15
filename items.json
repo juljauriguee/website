@@ -1,0 +1,37 @@
+[
+    {
+        "id": "69319384c9bb2",
+        "IName": "Mango",
+        "Category": "Fruits",
+        "Qty": 46,
+        "Price": 38.75
+    },
+    {
+        "id": "693193bc1d6a6",
+        "IName": "Carrots",
+        "Category": "Vegetables",
+        "Qty": 22,
+        "Price": 26.8
+    },
+    {
+        "id": "693193d0a6f4f",
+        "IName": "Brown Rice",
+        "Category": "Grains",
+        "Qty": 120,
+        "Price": 59
+    },
+    {
+        "id": "6931940cdd503",
+        "IName": "Parsley",
+        "Category": "Herbs",
+        "Qty": 13,
+        "Price": 468
+    },
+    {
+        "id": "693f6a230c921",
+        "IName": "Egg",
+        "Category": "Other",
+        "Qty": 78,
+        "Price": 123
+    }
+]
